@@ -35,7 +35,7 @@ Download it and place it in `data/raw/`:
 
 ## Project Structure
 ```
-R/                      # analysis scripts, run in numbered order
+R/                      # analysis notebooks, run in numbered order from inside R/
 data/raw/               # original downloaded data (git-ignored)
 data/processed/         # cleaned data and feature table
 output/figures/         # plots
